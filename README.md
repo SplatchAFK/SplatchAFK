@@ -25,9 +25,9 @@ Shell au quotidien : scripts, automatisation, outils.
 
 **Ce qui m'intéresse**
 
-Sécurité offensive et défensive.<br>
-Linux et fonctionnement des systèmes.<br>
-Outils en terminal, sobres et utiles.
+Reverse engineering et analyse de binaires.<br>
+Exploitation mémoire : stack, heap, ROP.<br>
+Noyau Linux, appels système, fonctionnement du CPU.
 
 </td>
 </tr>
