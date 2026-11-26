@@ -1,73 +1,60 @@
+<h1 align="center">Splatch</h1>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/SplatchAFK/SplatchAFK/output/github-contribution-grid-snake-dark.svg" alt="Serpent de contributions" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/42-%C3%A9tudiant-1f2937?style=flat-square" alt="42" />
+  <img src="https://img.shields.io/badge/bas_niveau-C_%C2%B7_ASM_%C2%B7_Shell-1f2937?style=flat-square" alt="Bas niveau" />
+  <img src="https://img.shields.io/badge/cap-s%C3%A9curit%C3%A9-1f2937?style=flat-square" alt="Sécurité" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/statut-42_SCHOOL-87CEEB?style=for-the-badge" alt="Statut" />
-  <img src="https://img.shields.io/badge/focus-s%C3%A9curit%C3%A9-B0D4F1?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/cursus-common_core-6DB3D4?style=for-the-badge" alt="Cursus" />
-</p>
+<br>
 
----
+<table align="center">
+<tr>
+<td valign="top" width="50%">
 
-## 👤 À propos
+**En ce moment**
 
-<img align="right" alt="Coding" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
+C bas niveau : mémoire, pointeurs, opérations bit à bit.<br>
+Assembleur, pour lire ce que le compilateur produit.<br>
+Shell au quotidien : scripts, automatisation, outils.
 
-Étudiant à l'école **42**.
-Ce GitHub retrace toute ma progression, depuis mes débuts en tant que développeur junior jusqu'à, je l'espère, développeur senior.
+</td>
+<td valign="top" width="50%">
 
-**Mes centres d'intérêt :**
+**Ce qui m'intéresse**
 
-- 🔒 Cybersécurité & Ethical Hacking
-- 🐧 Systèmes Linux & Programmation Bas Niveau
-- 🔐 Création d'outils sécurisés et respectueux de la vie privée
-- 📟 Création de CLI (mini-games / outils en tout genre)
+Sécurité offensive et défensive.<br>
+Linux et fonctionnement des systèmes.<br>
+Outils en terminal, sobres et utiles.
 
-<br clear="right"/>
-
----
-
-## 🛠️ Stack & Outils
-
-<h4 align="center">Langages</h4>
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-87CEEB?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Python-6DB3D4?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-87CEEB?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-6DB3D4?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Shell-4A8FBB?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Shell" />
-  <img src="https://img.shields.io/badge/Make-6DB3D4?style=for-the-badge&logoColor=white" alt="Make" />
-</p>
-
-<h4 align="center">Outils & Environnement</h4>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Linux-B0D4F1?style=for-the-badge&logo=linux&logoColor=333" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-5A9FCA?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Vim-87CEEB?style=for-the-badge&logo=vim&logoColor=white" alt="Vim" />
-  <img src="https://img.shields.io/badge/VS_Code-6DB3D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Valgrind-4A8FBB?style=for-the-badge&logoColor=white" alt="Valgrind" />
+  <img src="https://skillicons.dev/icons?i=c,bash,python,linux,git,vim&theme=dark" alt="C, Bash, Python, Linux, Git, Vim" />
 </p>
 
 ---
 
-## 📂 Projets 42 & Other
-
-<div align="center">
-
-| Projet | Description | Statut |
-| :--- | :--- | :---: |
-| **ft_printf** | Réécriture de `printf` : parsing du format, arguments variadiques et conversions. | <img src="https://img.shields.io/badge/EN_COURS-87CEEB?style=for-the-badge" alt="En cours" /> |
-| **get_next_line** | Lecture d'une ligne depuis un file descriptor, gestion des buffers et des variables statiques. | <img src="https://img.shields.io/badge/%C3%80_VENIR-39424E?style=for-the-badge" alt="À venir" /> |
-| **ft_i_ii_iii** | Modules complémentaires du cursus. Compter en chiffre romain | <img src="https://img.shields.io/badge/%C3%80_VENIR-39424E?style=for-the-badge" alt="À venir" /> |
-
-</div>
+<h3 align="center">testeur des fous</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%97%8F-en_cours-87CEEB?style=flat-square" alt="Légende en cours" />
-  <img src="https://img.shields.io/badge/%E2%97%8B-%C3%A0_venir-39424E?style=flat-square" alt="Légende à venir" />
+  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="https://img.shields.io/github/stars/SplatchAFK/testeur_des_fous?style=flat-square&color=1f2937&label=%E2%98%85" alt="Étoiles" /></a>
+  <img src="https://img.shields.io/badge/version-3.5.0-1f2937?style=flat-square" alt="Version" />
+  <img src="https://img.shields.io/badge/langues-8-1f2937?style=flat-square" alt="Langues" />
 </p>
 
+Un testeur que j'ai créé pour les étudiants de 42. Il vérifie **Libft**, **ft_printf** et **get_next_line** comme la moulinette : prototypes comparés au sujet, Norme, Makefile, fuites et erreurs mémoire, fichiers en trop dans le rendu.
+
+Il embarque aussi un **examshell en C** et une **banque de 94 exercices**. Aucune solution fournie : il casse le code et montre où regarder. Tout se fait aux flèches, sans `sudo`.
+
+<p align="center"><a href="https://github.com/SplatchAFK/testeur_des_fous"><b>Voir le projet</b></a></p>
+
 ---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord-splatch__afk-1f2937?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
+</p>
