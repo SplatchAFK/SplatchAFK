@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="badges.svg" alt="Je code en C, Assembleur, Shell. Je vise : reverse engineering, exploitation mémoire, noyau Linux, sécurité offensive, CTF et HackTheBox" />
+  <img src="badges.svg" alt="Je code en C, Assembleur, Shell, Python. Je vise : reverse engineering, exploitation mémoire, noyau Linux, sécurité offensive, CTF et HackTheBox" />
 </p>
 
 ## En ce moment
@@ -41,7 +41,7 @@ Il embarque un **examshell en C** et une banque de **120 exercices** (dont **58 
 </p>
 
 <p align="center">
-  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="bouton_testeur_v3.svg" alt="Ouvrir le testeur des fous" /></a>
+  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="bouton_testeur_v4.svg" alt="Ouvrir le testeur des fous" /></a>
 </p>
 
 ## Stack
