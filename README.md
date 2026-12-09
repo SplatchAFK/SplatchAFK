@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banniere_v5.svg" alt="Splatch" />
+  <img src="banniere_v7.svg" alt="Splatch" />
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ Il embarque un **examshell en C** et une banque de **120 exercices** (dont **58 
 </p>
 
 <p align="center">
-  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="bouton_testeur_v6.svg" alt="Ouvrir le testeur des fous" /></a>
+  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="bouton_testeur_v9.svg" alt="Ouvrir le testeur des fous" /></a>
 </p>
 
 ## Stack
