@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="badges.svg" alt="Je code en C, Assembleur, Shell, Python. Je vise : reverse engineering, exploitation mémoire, noyau Linux, sécurité offensive, CTF" />
+  <img src="badges_v2.svg" alt="Je code en C, Assembleur, Shell, Python. Je vise : reverse engineering, exploitation mémoire, noyau Linux, sécurité offensive, CTF, prompt injection, red teaming LLM, adversarial ML" />
 </p>
 
 ## En ce moment
