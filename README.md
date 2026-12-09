@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="banniere.svg" alt="Splatch" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SplatchAFK/SplatchAFK/output/github-contribution-grid-snake-dark.svg" alt="Serpent de contributions" />
+  <img src="banniere_nuit.svg" alt="Splatch" />
 </p>
 
 <p align="center">
@@ -31,11 +27,6 @@ Comprendre l'informatique de bout en bout, du transistor à l'IA.
 - [ ] **Milestone 4** : piscine Python
 - [ ] **Milestones 5 à 7** : système, réseau, conteneurs et IA (Born2beroot, NetPractice, Inception)
 - [ ] **Milestone 8** : ft_transcendence, fin du Common Core
-- [ ] **HackTheBox** : certification CJCA
-- [ ] Premier **CTF** terminé et premiers **writeups** publics
-- [ ] **Reverse et pwn en autonomie** : assembleur, format ELF, binaires réels
-
-À cinq ans : des CVE à mon nom, un classement CTF et HackTheBox, et ma propre boîte de sécurité.
 
 ## Testeur des fous
 
@@ -50,7 +41,7 @@ Il embarque un **examshell en C** et une banque de **120 exercices** (dont **58 
 </p>
 
 <p align="center">
-  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="chevalier_pointe.svg" alt="Ouvrir le testeur des fous" /></a>
+  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="bouton_testeur.svg" alt="Ouvrir le testeur des fous" /></a>
 </p>
 
 <p align="center"><a href="https://github.com/SplatchAFK/testeur_des_fous"><b>▶ Ouvrir le testeur des fous</b></a></p>
