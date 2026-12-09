@@ -7,8 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C_%C2%B7_ASM_%C2%B7_Shell-bas_niveau-4A8FBB?style=flat-square&labelColor=0d1117" alt="Bas niveau" />
-  <img src="https://img.shields.io/badge/cap-s%C3%A9curit%C3%A9-87CEEB?style=flat-square&labelColor=0d1117" alt="Sécurité" />
+  <img src="badges.svg" alt="Je code en C, Assembleur, Shell. Je vise : reverse engineering, exploitation mémoire, noyau Linux, sécurité offensive, CTF et HackTheBox" />
 </p>
 
 ## En ce moment
@@ -23,20 +22,36 @@
 - **Exploitation mémoire** : stack, heap, ROP
 - **Noyau Linux**, appels système, fonctionnement du CPU
 
+## Objectifs
+
+Comprendre l'informatique de bout en bout, du transistor à l'IA.
+
+- [x] **42** : Libft, ft_printf, get_next_line
+- [ ] **42** : Minishell, puis le reste du tronc commun
+- [ ] **HackTheBox** : certification CJCA
+- [ ] Premier **CTF** terminé et premiers **writeups** publics
+- [ ] **Bas niveau à 42** : Libasm, ft_malloc, ft_nm, ft_strace
+- [ ] **Sécurité guidée** : Snow Crash, RainFall, Override
+
+À cinq ans : des CVE à mon nom, un classement CTF et HackTheBox, et ma propre boîte de sécurité.
+
 ## Testeur des fous
 
 Le testeur que j'ai créé pour les étudiants de 42. Il contrôle **Libft**, **ft_printf** et **get_next_line** comme la moulinette : prototypes, Norme, Makefile, fuites mémoire, fichiers en trop.
 
-Il embarque un **examshell en C** et une banque de **94 exercices**, en 8 langues. Aucune solution : il casse le code et montre où regarder.
+Il embarque un **examshell en C** et une banque de **120 exercices** (dont **58 d'exam**), en 8 langues. Aucune solution : il casse le code et montre où regarder.
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/SplatchAFK/testeur_des_fous?style=flat-square&color=87CEEB&labelColor=0d1117&label=%E2%98%85" alt="Étoiles" />
-  <img src="https://img.shields.io/github/last-commit/SplatchAFK/testeur_des_fous?style=flat-square&color=6DB3D4&labelColor=0d1117&label=mis%20%C3%A0%20jour" alt="Dernière mise à jour" />
+  <img src="https://img.shields.io/github/v/release/SplatchAFK/testeur_des_fous?style=flat-square&color=9fb6c6&labelColor=0a0f17&label=version" alt="Version" />
+  <img src="https://img.shields.io/github/stars/SplatchAFK/testeur_des_fous?style=flat-square&color=87CEEB&labelColor=0a0f17&label=%E2%98%85" alt="Étoiles" />
+  <img src="https://img.shields.io/github/last-commit/SplatchAFK/testeur_des_fous?style=flat-square&color=36c9e6&labelColor=0a0f17&label=mis%20%C3%A0%20jour" alt="Dernière mise à jour" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="chevalier_pointe.svg" alt="Le chevalier montre le testeur des fous" /></a>
+  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="chevalier_pointe.svg" alt="Ouvrir le testeur des fous" /></a>
 </p>
+
+<p align="center"><a href="https://github.com/SplatchAFK/testeur_des_fous"><b>▶ Ouvrir le testeur des fous</b></a></p>
 
 ## Stack
 
@@ -44,21 +59,30 @@ Il embarque un **examshell en C** et une banque de **94 exercices**, en 8 langue
   <img src="https://skillicons.dev/icons?i=c,bash,python,linux,git&theme=dark" alt="C, Bash, Python, Linux, Git" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Make-9fb6c6?style=flat-square&logo=gnu&logoColor=0a0f17" alt="Make" />
+  <img src="https://img.shields.io/badge/Valgrind-87CEEB?style=flat-square" alt="Valgrind" />
+  <img src="https://img.shields.io/badge/Norminette-36c9e6?style=flat-square" alt="Norminette" />
+</p>
+
 ## Setup
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Windows_+_WSL-4A8FBB?style=flat-square&logo=windows&logoColor=white" alt="Windows et WSL" />
+  <img src="https://img.shields.io/badge/Ubuntu-87CEEB?style=flat-square&logo=ubuntu&logoColor=0d1117" alt="Ubuntu" />
   <img src="https://img.shields.io/badge/Fedora-87CEEB?style=flat-square&logo=fedora&logoColor=0d1117" alt="Fedora" />
   <img src="https://img.shields.io/badge/Debian-6DB3D4?style=flat-square&logo=debian&logoColor=0d1117" alt="Debian" />
-  <img src="https://img.shields.io/badge/Windows-4A8FBB?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/Arch-6DB3D4?style=flat-square&logo=archlinux&logoColor=0d1117" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/zsh-9fb6c6?style=flat-square&logo=zsh&logoColor=0d1117" alt="zsh" />
   <img src="https://img.shields.io/badge/Vim-87CEEB?style=flat-square&logo=vim&logoColor=0d1117" alt="Vim" />
   <img src="https://img.shields.io/badge/VS_Code-6DB3D4?style=flat-square&logo=visualstudiocode&logoColor=0d1117" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Obsidian-9fb6c6?style=flat-square&logo=obsidian&logoColor=0d1117" alt="Obsidian" />
 </p>
 
 ## Statistiques
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SplatchAFK&show_icons=true&hide_border=true&bg_color=0d1117&title_color=87CEEB&icon_color=6DB3D4&text_color=c9d1d9&locale=fr" alt="Statistiques GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SplatchAFK&layout=compact&hide_border=true&bg_color=0d1117&title_color=87CEEB&text_color=c9d1d9&locale=fr" alt="Langages" />
+  <img src="https://raw.githubusercontent.com/SplatchAFK/SplatchAFK/output/stats.svg" alt="Statistiques GitHub" />
 </p>
 
 <p align="center">
