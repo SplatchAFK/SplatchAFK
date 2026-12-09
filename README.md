@@ -26,12 +26,14 @@
 
 Comprendre l'informatique de bout en bout, du transistor à l'IA.
 
-- [x] **42** : Libft, ft_printf, get_next_line
-- [ ] **42** : Minishell, puis le reste du tronc commun
+- [x] **42 Next, milestones 1 et 2** : Libft, ft_printf, get_next_line
+- [ ] **Milestone 3** : push_swap
+- [ ] **Milestone 4** : piscine Python
+- [ ] **Milestones 5 à 7** : système, réseau, conteneurs et IA (Born2beroot, NetPractice, Inception)
+- [ ] **Milestone 8** : ft_transcendence, fin du Common Core
 - [ ] **HackTheBox** : certification CJCA
 - [ ] Premier **CTF** terminé et premiers **writeups** publics
-- [ ] **Bas niveau à 42** : Libasm, ft_malloc, ft_nm, ft_strace
-- [ ] **Sécurité guidée** : Snow Crash, RainFall, Override
+- [ ] **Reverse et pwn en autonomie** : assembleur, format ELF, binaires réels
 
 À cinq ans : des CVE à mon nom, un classement CTF et HackTheBox, et ma propre boîte de sécurité.
 
