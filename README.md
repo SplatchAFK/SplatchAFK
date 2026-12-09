@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banniere_v8.svg" alt="Splatch" />
+  <img src="banniere_v9.svg" alt="Splatch" />
 </p>
 
 <p align="center">
