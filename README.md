@@ -44,8 +44,6 @@ Il embarque un **examshell en C** et une banque de **120 exercices** (dont **58 
   <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="bouton_testeur.svg" alt="Ouvrir le testeur des fous" /></a>
 </p>
 
-<p align="center"><a href="https://github.com/SplatchAFK/testeur_des_fous"><b>▶ Ouvrir le testeur des fous</b></a></p>
-
 ## Stack
 
 <p align="center">
