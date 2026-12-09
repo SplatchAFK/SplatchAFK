@@ -41,7 +41,7 @@ Il embarque un **examshell en C** et une banque de **120 exercices** (dont **58 
 </p>
 
 <p align="center">
-  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="bouton_testeur_v10.svg" alt="Ouvrir le testeur des fous" /></a>
+  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="bouton_testeur_v11.svg" alt="Ouvrir le testeur des fous" /></a>
 </p>
 
 ## Stack
@@ -59,7 +59,8 @@ Il embarque un **examshell en C** et une banque de **120 exercices** (dont **58 
 ## Setup
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows_+_WSL-4A8FBB?style=flat-square&logo=windows&logoColor=white" alt="Windows et WSL" />
+  <img src="https://img.shields.io/badge/Windows-4A8FBB?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNCA5LjggMnY5LjVIMHpNMTEgMS45IDI0IDB2MTEuNUgxMXpNMCAxMi41aDkuOFYyMkwwIDIwLjZ6TTExIDEyLjVoMTNWMjRsLTEzLTEuOXoiLz48L3N2Zz4=" alt="Windows" />
+  <img src="https://img.shields.io/badge/WSL-4A8FBB?style=flat-square&logo=linux&logoColor=white" alt="WSL" />
   <img src="https://img.shields.io/badge/Ubuntu-87CEEB?style=flat-square&logo=ubuntu&logoColor=0d1117" alt="Ubuntu" />
   <img src="https://img.shields.io/badge/Fedora-87CEEB?style=flat-square&logo=fedora&logoColor=0d1117" alt="Fedora" />
   <img src="https://img.shields.io/badge/Debian-6DB3D4?style=flat-square&logo=debian&logoColor=0d1117" alt="Debian" />
