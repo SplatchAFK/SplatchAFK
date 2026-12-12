@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" shape-rendering="crispEdges">
+<rect x="8" y="8" width="432" height="220" fill="#0a0f17"/><rect x="9" y="9" width="430" height="218" fill="none" stroke="#9fb6c6" stroke-width="2"/><rect x="14" y="14" width="420" height="208" fill="none" stroke="#1f2f3f" stroke-width="2"/><path d="M8 2L14 8L8 14L2 8Z" fill="#d8e6ee"/><path d="M440 2L446 8L440 14L434 8Z" fill="#d8e6ee"/><path d="M8 222L14 228L8 234L2 228Z" fill="#d8e6ee"/><path d="M440 222L446 228L440 234L434 228Z" fill="#d8e6ee"/><text x="224.0" y="40" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15" letter-spacing="3" fill="#9fb6c6">CHRONIQUES</text><path d="M164.0 50h120" stroke="#34495c" stroke-width="2"/>
+<text x="80" y="100" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="bold" fill="#eef3f4">336</text>
+<text x="80" y="122" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">Contributions (1 an)</text>
+<text x="224" y="100" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="bold" fill="#eef3f4">0 j</text>
+<text x="224" y="122" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">Série en cours</text>
+<text x="368" y="100" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="bold" fill="#eef3f4">11 j</text>
+<text x="368" y="122" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">Meilleure série</text>
+<text x="80" y="170" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="bold" fill="#eef3f4">330</text>
+<text x="80" y="192" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">Commits</text>
+<text x="224" y="170" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="bold" fill="#eef3f4">19</text>
+<text x="224" y="192" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">Étoiles</text>
+<text x="368" y="170" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="bold" fill="#eef3f4">1</text>
+<text x="368" y="192" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">Pull requests</text>
+<rect x="460" y="8" width="432" height="220" fill="#0a0f17"/><rect x="461" y="9" width="430" height="218" fill="none" stroke="#9fb6c6" stroke-width="2"/><rect x="466" y="14" width="420" height="208" fill="none" stroke="#1f2f3f" stroke-width="2"/><path d="M460 2L466 8L460 14L454 8Z" fill="#d8e6ee"/><path d="M892 2L898 8L892 14L886 8Z" fill="#d8e6ee"/><path d="M460 222L466 228L460 234L454 228Z" fill="#d8e6ee"/><path d="M892 222L898 228L892 234L886 228Z" fill="#d8e6ee"/><text x="676.0" y="40" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15" letter-spacing="3" fill="#9fb6c6">LANGAGES</text><path d="M616.0 50h120" stroke="#34495c" stroke-width="2"/>
+<path d="M486 74l5 5l-5 5l-5 -5z" fill="#87CEEB"/>
+<text x="500" y="84" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" fill="#eef3f4">C</text>
+<rect x="610" y="75" width="200" height="10" fill="#141d29"/>
+<rect x="610" y="75" width="163" height="10" fill="#87CEEB"/>
+<text x="866" y="84" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">81.7 %</text>
+<path d="M486 104l5 5l-5 5l-5 -5z" fill="#36c9e6"/>
+<text x="500" y="114" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" fill="#eef3f4">Shell</text>
+<rect x="610" y="105" width="200" height="10" fill="#141d29"/>
+<rect x="610" y="105" width="26" height="10" fill="#36c9e6"/>
+<text x="866" y="114" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">13.1 %</text>
+<path d="M486 134l5 5l-5 5l-5 -5z" fill="#c9b48d"/>
+<text x="500" y="144" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" fill="#eef3f4">Python</text>
+<rect x="610" y="135" width="200" height="10" fill="#141d29"/>
+<rect x="610" y="135" width="9" height="10" fill="#c9b48d"/>
+<text x="866" y="144" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">4.7 %</text>
+<path d="M486 164l5 5l-5 5l-5 -5z" fill="#8fa9bc"/>
+<text x="500" y="174" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" fill="#eef3f4">Makefile</text>
+<rect x="610" y="165" width="200" height="10" fill="#141d29"/>
+<rect x="610" y="165" width="2" height="10" fill="#8fa9bc"/>
+<text x="866" y="174" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#7f99ad">0.5 %</text>
+<text x="450.0" y="244" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" fill="#34495c">mis à jour le 12/12/2026</text>
+</svg>
