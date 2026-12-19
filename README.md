@@ -30,9 +30,9 @@ Comprendre l'informatique de bout en bout, du transistor à l'IA.
 
 ## Testeur des fous
 
-Le testeur que j'ai créé pour les étudiants de 42. Il contrôle **Libft**, **ft_printf** et **get_next_line** comme la moulinette : prototypes, Norme, Makefile, fuites mémoire, fichiers en trop.
+Un outil en terminal, en cours de refonte, pour apprendre à écrire de meilleurs tests en C. Ce n'est plus lui qui corrige à ta place : tu écris tes propres tests, et il les met à l'épreuve pour te montrer où ils sont faibles.
 
-Il embarque un **examshell en C** et une banque de **120 exercices** (dont **58 d'exam**), en 8 langues. Aucune solution : il casse le code et montre où regarder.
+Aucun sujet, aucun exercice, aucune solution. D'autres nouveautés arrivent avec la bêta.
 
 <p align="center">
   <img src="https://img.shields.io/github/v/release/SplatchAFK/testeur_des_fous?style=flat-square&color=9fb6c6&labelColor=0a0f17&label=version" alt="Version" />
