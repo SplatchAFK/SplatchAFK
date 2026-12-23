@@ -31,7 +31,11 @@ Comprendre l'informatique de bout en bout, du transistor à l'IA.
 ## Testeur des fous
 
 <p align="center">
-  <a href="https://github.com/SplatchAFK/Testeur-des-fous"><img src="testeur_bientot.gif" width="100%" alt="Testeur des fous, ça arrive bientôt" /></a>
+  <a href="https://github.com/SplatchAFK/Testeur-des-fous"><img src="testeur_bientot_v2.gif" width="100%" alt="Testeur des fous, ça arrive bientôt" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SplatchAFK/Testeur-des-fous"><img src="testeur_bouton.gif" width="50%" alt="Voir le dépôt Testeur-des-fous" /></a>
 </p>
 
 ## Stack
