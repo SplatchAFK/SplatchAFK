@@ -30,18 +30,8 @@ Comprendre l'informatique de bout en bout, du transistor à l'IA.
 
 ## Testeur des fous
 
-Un outil en terminal, en cours de refonte, pour apprendre à écrire de meilleurs tests en C. Ce n'est plus lui qui corrige à ta place : tu écris tes propres tests, et il les met à l'épreuve pour te montrer où ils sont faibles.
-
-Aucun sujet, aucun exercice, aucune solution. D'autres nouveautés arrivent avec la bêta.
-
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/SplatchAFK/testeur_des_fous?style=flat-square&color=9fb6c6&labelColor=0a0f17&label=version" alt="Version" />
-  <img src="https://img.shields.io/github/stars/SplatchAFK/testeur_des_fous?style=flat-square&color=87CEEB&labelColor=0a0f17&label=%E2%98%85" alt="Étoiles" />
-  <img src="https://img.shields.io/github/last-commit/SplatchAFK/testeur_des_fous?style=flat-square&color=36c9e6&labelColor=0a0f17&label=mis%20%C3%A0%20jour" alt="Dernière mise à jour" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/SplatchAFK/testeur_des_fous"><img src="bouton_testeur_v13.svg" alt="Ouvrir le testeur des fous" /></a>
+  <a href="https://github.com/SplatchAFK/Testeur-des-fous"><img src="bouton_testeur_v13.svg" alt="Ouvrir le testeur des fous" /></a>
 </p>
 
 ## Stack
