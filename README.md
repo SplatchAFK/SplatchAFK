@@ -31,7 +31,7 @@ Comprendre l'informatique de bout en bout, du transistor à l'IA.
 ## Atlas des fous (ADF)
 
 <p align="center">
-  <a href="https://github.com/SplatchAFK/Atlas-des-fous"><img src="atlas_bientot.gif" width="100%" alt="Atlas des fous, ça arrive bientôt" /></a>
+  <a href="https://github.com/SplatchAFK/Atlas-des-fous"><img src="atlas_beta.gif" width="100%" alt="Atlas des fous, la bêta est sortie" /></a>
 </p>
 
 <p align="center">
